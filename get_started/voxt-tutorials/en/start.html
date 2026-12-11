@@ -64,7 +64,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="0.2.0" />
-    <meta name="docbuild:last-update" content="Nov 26, 2026"/>
+    <meta name="docbuild:last-update" content="Dec 11, 2026"/>
   
     
     <script src="../../../_static/searchtools.js"></script>
@@ -310,6 +310,7 @@
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../cookbook/companies/tencent.html">Tencent</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../cookbook/auk.html">AuK</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../cookbook/hy_simulmt.html">Hy-SimulMT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../cookbook/musetalk.html">MuseTalk</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../cookbook/companies/zyphra.html">Zyphra</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -331,6 +332,19 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../cookbook/companies/fireredteam.html">FireRedTeam</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../cookbook/firered_tts3.html">FireRedTTS3</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../cookbook/companies/higurashi_ai.html">Higurashi AI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../cookbook/haru.html">Haru</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../cookbook/companies/soul_ai_lab.html">Soul AI Lab</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../cookbook/flashhead.html">FlashHead</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../cookbook/companies/other.html">Other</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../cookbook/ellsa2.html">ELLSA 2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../cookbook/miburi.html">MIBURI</a></li>
 </ul>
 </details></li>
 </ul>
@@ -364,11 +378,13 @@
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/reference_encode_service.html">Reference Encode Service</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/profiler.html">Request-level profiler</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/qwen3_asr_concurrency_profile.html">Qwen3-ASR High-Concurrency Benchmark and Bottleneck Profile</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/qwen3_asr_dflash_benchmarks.html">Qwen3-ASR DFlash Benchmarks</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/full_duplex_guide.html">Full-Duplex Guide</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/tts_bench.html">TTS benchmark runbook</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/tts_model_integration.html">TTS Model Integration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/asr_bench.html">ASR benchmark runbook</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/omni_offline_bench.html">MiniCPM-o offline benchmark runbook</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/omni_reference_results.html">Omni Understanding Reference Results, May 2026</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/rl_admin_control.html">RL Admin Control</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/ci_labels.html">CI Workflows and Labels</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../developer_reference/bump_version.html">Bumping the SGLang Pin</a></li>
@@ -637,9 +653,9 @@
 </section>
 <section id="download-a-beta">
 <h2>Download a Beta<a class="headerlink" href="#download-a-beta" title="Link to this heading">#</a></h2>
-<p>Every change to Voxt merged into <code class="docutils literal notranslate"><span class="pre">main</span></code> builds a Beta, versioned <code class="docutils literal notranslate"><span class="pre">2.1.4-beta.YYYYMMDD.N</span></code> (the date and the build number). A Beta is newer than the release and may be less stable.</p>
+<p>Every change to Voxt merged into <code class="docutils literal notranslate"><span class="pre">main</span></code> builds a Beta, versioned <code class="docutils literal notranslate"><span class="pre">2.2.0-beta.YYYYMMDD.N</span></code> (the date and the build number). A Beta is newer than the release and may be less stable.</p>
 <p>A Beta updates itself: <strong>Check for Updates…</strong> in the Voxt menu finds the newest Beta on GitHub releases and installs it in the app. You can still install a Beta by hand from its <code class="docutils literal notranslate"><span class="pre">.dmg</span></code>, and installing the release’s <code class="docutils literal notranslate"><span class="pre">.dmg</span></code> takes you back.</p>
-<p>To find the newest Beta (as of November 23, 2026 it is <code class="docutils literal notranslate"><span class="pre">2.1.4-beta.20261123.105</span></code>, build #105):</p>
+<p>To find the newest Beta:</p>
 <ol class="arabic simple">
 <li><p>Open the <a class="reference external" href="https://github.com/sgl-project/sglang-omni/releases">Voxt releases</a>: the newest pre-release is the newest Beta. Expand <strong>Assets</strong> and click <code class="docutils literal notranslate"><span class="pre">Voxt-…-beta.…-arm64.dmg</span></code>.</p></li>
 <li><p>Or open the <a class="reference external" href="https://github.com/sgl-project/sglang-omni/actions/workflows/voxt-beta.yaml">Voxt Beta runs</a>: the top run with a green check on <code class="docutils literal notranslate"><span class="pre">main</span></code> is the newest successful build. Skip runs with a yellow dot (still building) or a red cross (failed). Open that run, scroll to <strong>Artifacts</strong> and click <code class="docutils literal notranslate"><span class="pre">Voxt-…-beta.…-arm64</span></code> to download a ZIP; this route needs a GitHub sign-in, and artifacts are kept for 14 days.</p></li>
@@ -766,7 +782,7 @@ By SGLang-Omni Team
   
   <div class="footer-item">
     <p class="last-updated">
-  Last updated on Nov 26, 2026.
+  Last updated on Dec 11, 2026.
   <br/>
 </p>
   </div>
