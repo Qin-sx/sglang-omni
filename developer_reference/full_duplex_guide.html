@@ -54,7 +54,7 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../_static/js/sidebar_company_toggle.js?v=a607c0d6"></script>
     <script src="../_static/js/qwen3_omni_server_generator.js?v=d7738e8a"></script>
-    <script src="../_static/js/ming_omni_server_generator.js?v=7979a72f"></script>
+    <script src="../_static/js/ming_omni_server_generator.js?v=faabc35a"></script>
     <script src="../_static/js/voxt_anim.js?v=29b2ca9c"></script>
     <link rel="icon" href="../_static/logo.ico"/>
     <link rel="index" title="Index" href="../genindex.html" />
@@ -64,7 +64,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="0.3.0" />
-    <meta name="docbuild:last-update" content="Dec 19, 2026"/>
+    <meta name="docbuild:last-update" content="Dec 27, 2026"/>
   
     
     <script src="../_static/searchtools.js"></script>
@@ -270,6 +270,7 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/adventists_ai.html">Adventists AI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/sophon_realtime.html">Sophon-Realtime</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../cookbook/sophon_realtime_v2.html">Sophon-Realtime v2</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/fireredteam.html">FireRedTeam</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -304,6 +305,10 @@
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/ming_tts.html">Ming-Omni-TTS</a></li>
 </ul>
 </details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/kyutai.html">Kyutai</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../cookbook/moshi.html">Moshi</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/map.html">M·A·P</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/yue2.html">YuE2</a></li>
 </ul>
@@ -331,6 +336,7 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/openbmb.html">OpenBMB</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/minicpm_o.html">MiniCPM-o</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../cookbook/voxcpm.html">VoxCPM speech synthesis</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/openmoss.html">OpenMOSS</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -361,8 +367,13 @@
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/zonos3.html">Zonos3</a></li>
 </ul>
 </details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/amphion.html">Amphion</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../cookbook/amphionlive.html">AmphionLive-1.0</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../cookbook/companies/other.html">Other</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/ellsa2.html">ELLSA 2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../cookbook/irodori_tts.html">Irodori-TTS</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/miburi.html">MIBURI</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../cookbook/sglive.html">SGLive: Voice Computer Use</a></li>
 </ul>
@@ -661,6 +672,7 @@
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-with-motion-miburi">Native Full Duplex with Motion: MIBURI</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-nemotron-voicechat">Native Full Duplex: Nemotron VoiceChat</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-haru">Native Full Duplex: Haru</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-amphionlive">Native Full Duplex: AmphionLive</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#turn-based-fish-realtime1-mini">Turn-Based: Fish Realtime1-Mini</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#turn-based-qwen3-omni">Turn-Based: Qwen3-Omni</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#streaming-cascade">Streaming Cascade</a></li>
@@ -744,9 +756,9 @@
 <tbody>
 <tr class="row-even"><td><p>Native full duplex</p></td>
 <td><p>One model listens and speaks at the same time and decides itself when to talk</p></td>
-<td><p>MiniCPM-o 4.5; also PersonaPlex, Nemotron VoiceChat, and Haru</p></td>
+<td><p>MiniCPM-o 4.5; also PersonaPlex, Moshi, Nemotron VoiceChat, Haru, and AmphionLive-1.0</p></td>
 <td><p>1 (4 for Haru-122B)</p></td>
-<td><p><a class="reference internal" href="#native-full-duplex-minicpm-o"><span class="std std-ref">MiniCPM-o</span></a>, <a class="reference internal" href="#native-full-duplex-haru"><span class="std std-ref">Haru</span></a></p></td>
+<td><p><a class="reference internal" href="#native-full-duplex-minicpm-o"><span class="std std-ref">MiniCPM-o</span></a>, <a class="reference internal" href="#native-full-duplex-personaplex"><span class="std std-ref">PersonaPlex / Moshi</span></a>, <a class="reference internal" href="#native-full-duplex-haru"><span class="std std-ref">Haru</span></a>, <a class="reference internal" href="#native-full-duplex-amphionlive"><span class="std std-ref">AmphionLive-1.0</span></a></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">minicpmo</span></code> (default)</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">run-native-duplex</span></code></p></td>
 </tr>
@@ -795,9 +807,9 @@
 <td><p><code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">pip</span> <span class="pre">install</span> <span class="pre">onnx</span> <span class="pre">einops</span></code> (the <code class="docutils literal notranslate"><span class="pre">minicpm-o</span></code> extra)</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">openbmb/MiniCPM-o-4_5</span></code></p></td>
 </tr>
-<tr class="row-odd"><td><p>Native: PersonaPlex</p></td>
-<td><p><code class="docutils literal notranslate"><span class="pre">pyloudnorm</span></code>, only for recorded voice prompts</p></td>
-<td><p><code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">nvidia/personaplex-7b-v1</span></code> (gated: accept the license and <code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">auth</span> <span class="pre">login</span></code> first)</p></td>
+<tr class="row-odd"><td><p>Native: PersonaPlex / Moshi</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">pyloudnorm</span></code>, only for PersonaPlex recorded voice prompts</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">nvidia/personaplex-7b-v1</span></code> (gated) or <code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">kyutai/moshiko-pytorch-bf16</span></code> / <code class="docutils literal notranslate"><span class="pre">kyutai/moshika-pytorch-bf16</span></code> (open)</p></td>
 </tr>
 <tr class="row-even"><td><p>Native: Nemotron VoiceChat</p></td>
 <td><p>None</p></td>
@@ -807,15 +819,19 @@
 <td><p><code class="docutils literal notranslate"><span class="pre">haru-speech==0.1.1</span></code> (the <code class="docutils literal notranslate"><span class="pre">haru</span></code> extra)</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">higurashi-ai/Haru-4B</span></code> or <code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">higurashi-ai/Haru-122B-A10B-Preview</span></code> (see <a class="reference internal" href="../cookbook/haru.html"><span class="std std-doc">Haru</span></a>)</p></td>
 </tr>
-<tr class="row-even"><td><p>Turn-based: Fish Realtime1-Mini</p></td>
+<tr class="row-even"><td><p>Native: AmphionLive-1.0</p></td>
+<td><p>None</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">AmphionLive/AmphionLive-1.0-9B</span></code> (or <code class="docutils literal notranslate"><span class="pre">4B</span></code>, <code class="docutils literal notranslate"><span class="pre">1.7B</span></code>) and <code class="docutils literal notranslate"><span class="pre">AmphionLive/AmphionLive-1.0-Talker</span></code>, exported with <code class="docutils literal notranslate"><span class="pre">scripts/export_amphionlive.py</span></code> (see <a class="reference internal" href="../cookbook/amphionlive.html"><span class="std std-doc">AmphionLive-1.0</span></a>)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Turn-based: Fish Realtime1-Mini</p></td>
 <td><p>S2-Pro codec dependencies</p></td>
 <td><p><a class="reference internal" href="../cookbook/fishaudio_realtime1_mini.html"><span class="std std-doc">Fish Audio Realtime1-Mini</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>Turn-based: Qwen3-Omni</p></td>
+<tr class="row-even"><td><p>Turn-based: Qwen3-Omni</p></td>
 <td><p>None</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">Qwen/Qwen3-Omni-30B-A3B-Instruct</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Cascaded</p></td>
+<tr class="row-odd"><td><p>Cascaded</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">pip</span> <span class="pre">install</span> <span class="pre">websockets</span> <span class="pre">httpx</span></code>, the dependencies of <a class="reference internal" href="../cookbook/qwen3_asr.html"><span class="std std-doc">Qwen3-ASR</span></a> and <a class="reference internal" href="../cookbook/qwen3_tts.html"><span class="std std-doc">Qwen3-TTS</span></a>, and a separate venv for the <a class="reference internal" href="#the-forced-alignment-worker"><span class="std std-ref">forced-alignment worker</span></a></p></td>
 <td><p>The profile’s models; see <a class="reference internal" href="#streaming-cascade"><span class="std std-ref">Streaming Cascade</span></a></p></td>
 </tr>
@@ -1049,7 +1065,7 @@
 </tbody>
 </table>
 </div>
-<p>The whole session is one response: <code class="docutils literal notranslate"><span class="pre">response.created</span></code> arrives with the first output, each unit brings 80 ms of agent audio (160 ms for the first), and <code class="docutils literal notranslate"><span class="pre">response.done</span></code> follows the end of the input. The transcript is the words the model speaks, streamed word piece by word piece. <code class="docutils literal notranslate"><span class="pre">response.cancel</span></code> and <code class="docutils literal notranslate"><span class="pre">conversation.item.truncate</span></code> are answered with <code class="docutils literal notranslate"><span class="pre">not_supported</span></code>, and the capabilities grant neither <code class="docutils literal notranslate"><span class="pre">supports_cancel</span></code> nor <code class="docutils literal notranslate"><span class="pre">supports_truncate</span></code>: a client can only mute its own playback, and the model keeps talking. The session variant only accepts <code class="docutils literal notranslate"><span class="pre">/v1/realtime</span></code> requests; use the default pipeline for <code class="docutils literal notranslate"><span class="pre">/generate</span></code> and chat completions.</p>
+<p>The whole session is one response: <code class="docutils literal notranslate"><span class="pre">response.created</span></code> arrives with the first output, each unit brings 80 ms of agent audio (160 ms for the first), and <code class="docutils literal notranslate"><span class="pre">response.done</span></code> follows the end of the input. The open <a class="reference internal" href="../cookbook/moshi.html"><span class="std std-doc">Kyutai Moshi</span></a> checkpoints serve on the same variant without a voice or role prompt; their first unit returns no audio. The transcript is the words the model speaks, streamed word piece by word piece. <code class="docutils literal notranslate"><span class="pre">response.cancel</span></code> and <code class="docutils literal notranslate"><span class="pre">conversation.item.truncate</span></code> are answered with <code class="docutils literal notranslate"><span class="pre">not_supported</span></code>, and the capabilities grant neither <code class="docutils literal notranslate"><span class="pre">supports_cancel</span></code> nor <code class="docutils literal notranslate"><span class="pre">supports_truncate</span></code>: a client can only mute its own playback, and the model keeps talking. The session variant only accepts <code class="docutils literal notranslate"><span class="pre">/v1/realtime</span></code> requests; use the default pipeline for <code class="docutils literal notranslate"><span class="pre">/generate</span></code> and chat completions.</p>
 </section>
 <section id="native-full-duplex-with-motion-miburi">
 <h3>Native Full Duplex with Motion: MIBURI<a class="headerlink" href="#native-full-duplex-with-motion-miburi" title="Link to this heading">#</a></h3>
@@ -1131,7 +1147,7 @@
 </tbody>
 </table>
 </div>
-<p>Every 80 ms of input has to pass perception, the thinker, the talker and the codec within 80 ms, or the conversation falls behind; concurrent conversations share that budget, and perception and the codec handle one conversation at a time. A conversation holds at most 6144 positions in the thinker and in the talker, about eight minutes; the unit that would pass it ends the session with <code class="docutils literal notranslate"><span class="pre">context_exhausted</span></code>.</p>
+<p>Every 80 ms of input has to pass perception, the thinker, the talker and the codec within 80 ms, or the conversation falls behind; concurrent conversations share that budget, and perception and the codec handle one conversation at a time. On <a class="reference internal" href="../cookbook/nemotron_voicechat.html#intel-cpu"><span class="std std-ref">Intel CPU</span></a>, units of a conversation overlap across the stages, so each stage has 80 ms of its own, and a unit’s <code class="docutils literal notranslate"><span class="pre">sglang.unit.done</span></code> confirms that its input was read and can arrive before its audio. A conversation holds at most 6144 positions in the thinker and in the talker, about eight minutes; the unit that would pass it ends the session with <code class="docutils literal notranslate"><span class="pre">context_exhausted</span></code>.</p>
 <p>The full-duplex server is ready when this returns JSON containing <code class="docutils literal notranslate"><span class="pre">&quot;native_full_duplex&quot;:true</span></code> and <code class="docutils literal notranslate"><span class="pre">&quot;native_unit_ms&quot;:80</span></code>:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>curl<span class="w"> </span>--fail<span class="w"> </span>http://localhost:8000/v1/realtime/capabilities
 </pre></div>
@@ -1171,6 +1187,22 @@ sgl-omni<span class="w"> </span>serve<span class="w"> </span>--config<span class
 <p>The server warms up <code class="docutils literal notranslate"><span class="pre">max_sessions</span></code> sessions before reporting ready. The WebSocket at <code class="docutils literal notranslate"><span class="pre">/v1/realtime</span></code> accepts 24 kHz mono PCM16 and streams 24 kHz speech with text. Haru processes each 3,200-sample frame as it arrives. <code class="docutils literal notranslate"><span class="pre">sglang.unit.done</span></code> acknowledges each 400 ms of input. A response ends with status <code class="docutils literal notranslate"><span class="pre">completed</span></code> and reason <code class="docutils literal notranslate"><span class="pre">pause</span></code> once Haru’s audio has been quiet for 2 s after it spoke, and the next frame starts a new one. Haru’s audio goes on across that boundary, so a client keeps playing what it has buffered. Ending input pads the last unit with silence.</p>
 <p>Set a character prompt in <code class="docutils literal notranslate"><span class="pre">session.instructions</span></code> and upload a reference voice as a base64 PCM16 WAV in <code class="docutils literal notranslate"><span class="pre">session.sglang.reference_audio</span></code>. <code class="docutils literal notranslate"><span class="pre">session.sglang.sampling</span></code> accepts <code class="docutils literal notranslate"><span class="pre">temperature</span></code>, <code class="docutils literal notranslate"><span class="pre">top_k</span></code>, <code class="docutils literal notranslate"><span class="pre">top_p</span></code>, <code class="docutils literal notranslate"><span class="pre">guidance_scale</span></code>, <code class="docutils literal notranslate"><span class="pre">seed</span></code>, <code class="docutils literal notranslate"><span class="pre">speak_first</span></code>, <code class="docutils literal notranslate"><span class="pre">eop_bias</span></code>, and <code class="docutils literal notranslate"><span class="pre">dry</span></code>. With <code class="docutils literal notranslate"><span class="pre">speak_first</span></code> enabled, the server sends the initial audio frame after <code class="docutils literal notranslate"><span class="pre">session.updated</span></code>.</p>
 <p><code class="docutils literal notranslate"><span class="pre">response.cancel</span></code> ends the current response. The next input frame continues the same model session and starts a new response.</p>
+</section>
+<section id="native-full-duplex-amphionlive">
+<h3>Native Full Duplex: AmphionLive<a class="headerlink" href="#native-full-duplex-amphionlive" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://github.com/AmphionTeam/AmphionLive">AmphionLive-1.0</a> (<code class="docutils literal notranslate"><span class="pre">9B</span></code>, <code class="docutils literal notranslate"><span class="pre">4B</span></code>, and <code class="docutils literal notranslate"><span class="pre">1.7B</span></code>) serves native 80 ms full-duplex conversations on <code class="docutils literal notranslate"><span class="pre">/v1/realtime</span></code> with five stages in three processes: <code class="docutils literal notranslate"><span class="pre">perception</span></code>, <code class="docutils literal notranslate"><span class="pre">thinker</span></code> with <code class="docutils literal notranslate"><span class="pre">frame_out</span></code>, and <code class="docutils literal notranslate"><span class="pre">talker</span></code> with <code class="docutils literal notranslate"><span class="pre">vocoder</span></code>. The <a class="reference internal" href="../cookbook/amphionlive.html"><span class="std std-doc">AmphionLive-1.0 cookbook</span></a> covers exporting a bundle from the published Hugging Face repositories, options, and benchmarks.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>scripts/export_amphionlive.py<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--thinker<span class="w"> </span>AmphionLive/AmphionLive-1.0-9B<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--output<span class="w"> </span>/path/to/exported-amphionlive-9b
+
+sgl-omni<span class="w"> </span>serve<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--config<span class="w"> </span>examples/configs/amphionlive_9b.yaml<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--model-path<span class="w"> </span>/path/to/exported-amphionlive-9b<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--enable-realtime<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--port<span class="w"> </span><span class="m">8080</span>
+</pre></div>
+</div>
+<p>The WebSocket at <code class="docutils literal notranslate"><span class="pre">/v1/realtime</span></code> accepts 16 kHz mono PCM16 in 80 ms (1,280-sample) units and streams 48 kHz mono PCM16 speech with text deltas and <code class="docutils literal notranslate"><span class="pre">sglang.unit.done</span></code> receipts. Ending input pads any trailing partial unit with silence. Clients can set <code class="docutils literal notranslate"><span class="pre">session.instructions</span></code> and select a packaged <code class="docutils literal notranslate"><span class="pre">session.sglang.voice</span></code> in <code class="docutils literal notranslate"><span class="pre">session.update</span></code>. If the bundle has no packaged voices, <code class="docutils literal notranslate"><span class="pre">/v1/realtime/capabilities</span></code> omits <code class="docutils literal notranslate"><span class="pre">voices</span></code>. Set <code class="docutils literal notranslate"><span class="pre">session.sglang.reference_audio</span></code> to <code class="docutils literal notranslate"><span class="pre">{&quot;media_type&quot;:&quot;audio/wav&quot;,&quot;data&quot;:&quot;&lt;base64&gt;&quot;}</span></code>. Use a PCM16 WAV of 1.5–12 seconds with RMS ≥ 0.005 after conversion to 16 kHz mono.</p>
 </section>
 <section id="turn-based-fish-realtime1-mini">
 <h3>Turn-Based: Fish Realtime1-Mini<a class="headerlink" href="#turn-based-fish-realtime1-mini" title="Link to this heading">#</a></h3>
@@ -1291,119 +1323,126 @@ curl<span class="w"> </span>--fail<span class="w"> </span>http://127.0.0.1:8000/
 <td><p>1</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-base-clone-motion</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-base-clone-xpu</span></code></p></td>
+<td><p>As <code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-base-clone</span></code></p></td>
+<td><p>As <code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-base-clone</span></code></p></td>
+<td><p>As <code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-base-clone</span></code></p></td>
+<td><p>3 Intel XPUs of 24 GB, one service per card (<a class="reference internal" href="../other_platforms/installation_xpu.html#streaming-cascade-turn-based-voice-agent-three-xpus"><span class="std std-ref">XPU guide</span></a>)</p></td>
+<td><p>Alignment worker on 8010, on the CPU</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-base-clone-motion</span></code></p></td>
 <td><p>Qwen3-ASR-1.7B on 8002</p></td>
 <td><p>Qwen3-4B-Instruct-2507 on 8000</p></td>
 <td><p>Qwen3-TTS-12Hz-1.7B-Base on 8005, cloning <code class="docutils literal notranslate"><span class="pre">reference_zh.wav</span></code> in the <code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-base-clone</span></code> directory, with ELLSA 2 body and face motion (<code class="docutils literal notranslate"><span class="pre">motion</span></code>, stage <code class="docutils literal notranslate"><span class="pre">ellsa2_motion</span></code>)</p></td>
 <td><p>1</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool</span></code> (benchmark and CI)</p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool</span></code> (benchmark and CI)</p></td>
 <td><p>Qwen3-ASR-1.7B on 8002</p></td>
 <td><p>Inkling-2-Mini with DSpark on 8003, from <a class="reference internal" href="#inkling-2-mini-the-default-chat-model"><span class="std std-ref">a venv of its own</span></a>, its reasoning kept out of the speech, speaking through <code class="docutils literal notranslate"><span class="pre">tts_start</span></code> (speaking through a tool)</p></td>
 <td><p>Qwen3-TTS-12Hz-1.7B-Base on 8005, cloning <code class="docutils literal notranslate"><span class="pre">voices/vivian.wav</span></code> with its transcript</p></td>
 <td><p>2: the language model on GPU 0, both speech models on GPU 1</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-one-gpu</span></code> (voice demo)</p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-one-gpu</span></code> (voice demo)</p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>1: every model on GPU 0, <a class="reference internal" href="#inkling-2-mini-on-one-gpu"><span class="std std-ref">the speech models started before the language model</span></a></p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-musetalk</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-musetalk</span></code></p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>As above, with a <code class="docutils literal notranslate"><span class="pre">speech_video</span></code> node running the speech_video stage, MuseTalk 1.5 in process, and publishing <code class="docutils literal notranslate"><span class="pre">jpeg_frame</span></code></p></td>
 <td><p>2, as above, the <code class="docutils literal notranslate"><span class="pre">speech_video</span></code> stage on GPU 1</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-musetalk-one-gpu</span></code> (avatar demo)</p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-musetalk-one-gpu</span></code> (avatar demo)</p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>1: every model and the <code class="docutils literal notranslate"><span class="pre">speech_video</span></code> stage on GPU 0, the speech models started before the language model</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-flashhead</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-flashhead</span></code></p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>As above, with a <code class="docutils literal notranslate"><span class="pre">speech_video</span></code> node running the flashhead stage, FlashHead Lite in process, and publishing <code class="docutils literal notranslate"><span class="pre">jpeg_frame</span></code></p></td>
 <td><p>2, as above, the <code class="docutils literal notranslate"><span class="pre">flashhead</span></code> stage on GPU 1</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-drama3-vivian-tts-tool</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-drama3-vivian-tts-tool</span></code></p></td>
 <td><p>Qwen3-ASR-1.7B on 8002</p></td>
 <td><p>As <code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool</span></code></p></td>
 <td><p>Fish Audio Drama 3 on 8005, cloning <code class="docutils literal notranslate"><span class="pre">voices/vivian.wav</span></code> with its transcript (<a class="reference internal" href="#fish-audio-drama-3-as-the-speech-model"><span class="std std-ref">Drama 3 as the speech model</span></a>)</p></td>
 <td><p>2: the language model on GPU 0, both speech models on GPU 1</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-drama3-vivian-tts-tool-musetalk</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-drama3-vivian-tts-tool-musetalk</span></code></p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>As above, with the <code class="docutils literal notranslate"><span class="pre">speech_video</span></code> node of <code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-musetalk</span></code></p></td>
 <td><p>2, as above, the <code class="docutils literal notranslate"><span class="pre">speech_video</span></code> stage on GPU 1</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-liveact</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool-liveact</span></code></p></td>
 <td><p>As above</p></td>
 <td><p>As above</p></td>
 <td><p>As above, with a <code class="docutils literal notranslate"><span class="pre">speech_video</span></code> node running the liveact stage, SoulX-LiveAct in process, and publishing <code class="docutils literal notranslate"><span class="pre">jpeg_frame</span></code></p></td>
 <td><p>4: as above, the <code class="docutils literal notranslate"><span class="pre">liveact</span></code> stage on GPUs 2 and 3</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-tts-tool</span></code> (rollback)</p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-tts-tool</span></code> (rollback)</p></td>
 <td><p>Qwen3-ASR-1.7B on 8002</p></td>
 <td><p>Qwen3.8-27B on 8003, thinking off, speaking through <code class="docutils literal notranslate"><span class="pre">tts_start</span></code> (speaking through a tool)</p></td>
 <td><p>Qwen3-TTS-12Hz-1.7B-Base on 8005, cloning <code class="docutils literal notranslate"><span class="pre">voices/vivian.wav</span></code> with its transcript</p></td>
 <td><p>2: the language model on GPU 0, both speech models on GPU 1; one H200 with <a class="reference internal" href="#a-live-demo-of-the-reference-profile"><span class="std std-ref">other memory fractions</span></a></p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-screen</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-screen</span></code></p></td>
 <td><p>As above</p></td>
 <td><p>Qwen3.8-27B on 8003, thinking off, writing what the user should read between <code class="docutils literal notranslate"><span class="pre">&lt;screen&gt;</span></code> and <code class="docutils literal notranslate"><span class="pre">&lt;/screen&gt;</span></code></p></td>
 <td><p>As above</p></td>
 <td><p>2, as above</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-styles</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-styles</span></code></p></td>
 <td><p>Qwen3-ASR-1.7B on 8002</p></td>
 <td><p>Qwen3.8-27B on 8003, thinking off, starting every reply with a style tag such as <code class="docutils literal notranslate"><span class="pre">[calm]</span></code>, held to the styles by a <code class="docutils literal notranslate"><span class="pre">regex</span></code></p></td>
 <td><p>Qwen3-TTS-12Hz-1.7B-Base on 8005, cloning <code class="docutils literal notranslate"><span class="pre">voices/vivian.wav</span></code>, or the Vivian recording of the reply’s style, with its transcript (speaking styles)</p></td>
 <td><p>2, as above</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-vivian</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-vivian</span></code></p></td>
 <td><p>Qwen3-ASR-1.7B on 8002</p></td>
 <td><p>Qwen3.8-27B on 8000, thinking off</p></td>
 <td><p>Qwen3-TTS-12Hz-1.7B-Base on 8005, cloning <code class="docutils literal notranslate"><span class="pre">voices/vivian.wav</span></code> with its transcript</p></td>
 <td><p>2, as above</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-vivian-dflash</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3-tts-vivian-dflash</span></code></p></td>
 <td><p>Qwen3-ASR-1.7B on 8002</p></td>
 <td><p>Qwen3.8-27B with DFlash on 8000, thinking off</p></td>
 <td><p>As above</p></td>
 <td><p>2, as above</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-streaming-qwen3-tts-vivian</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-streaming-qwen3-tts-vivian</span></code></p></td>
 <td><p>Qwen3-ASR-1.7B on 8002 with <code class="docutils literal notranslate"><span class="pre">--enable-realtime</span></code>, a partial transcript every 1000 ms of speech</p></td>
 <td><p>Qwen3.8-27B on 8000, thinking off</p></td>
 <td><p>As above</p></td>
 <td><p>2, as above</p></td>
 <td><p>Alignment worker on 8010</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nemotron-qwen3-tts</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nemotron-qwen3-tts</span></code></p></td>
 <td><p>Nemotron 3.5 streaming ASR on 8001</p></td>
 <td><p>Qwen3-4B-Instruct-2507 on 8000</p></td>
 <td><p>Qwen3-TTS-12Hz-0.6B-Base on 8004, cloning <code class="docutils literal notranslate"><span class="pre">reference.wav</span></code></p></td>
 <td><p>1</p></td>
 <td><p>Alignment worker on 8010; a recording at <code class="docutils literal notranslate"><span class="pre">reference.wav</span></code>, with <code class="docutils literal notranslate"><span class="pre">reference_text</span></code> set to its transcript</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nemotron-stage-qwen3-tts</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nemotron-stage-qwen3-tts</span></code></p></td>
 <td><p>Nemotron 3.5 ASR as the in-server <code class="docutils literal notranslate"><span class="pre">asr</span></code> stage on GPU 0</p></td>
 <td><p>Qwen3-4B-Instruct-2507 on 8000</p></td>
 <td><p>As above</p></td>
@@ -1417,7 +1456,7 @@ curl<span class="w"> </span>--fail<span class="w"> </span>http://127.0.0.1:8000/
 <section id="recovering-false-barge-ins">
 <h3>Recovering false barge-ins<a class="headerlink" href="#recovering-false-barge-ins" title="Link to this heading">#</a></h3>
 <p>The coordinator has three reply presentation commands: <code class="docutils literal notranslate"><span class="pre">yield_output</span></code> pauses delivery for one exact reply turn, <code class="docutils literal notranslate"><span class="pre">resume_output</span></code> releases that same held turn, and <code class="docutils literal notranslate"><span class="pre">interrupt</span></code> fences that turn’s remaining presentation. These commands control delivery; <code class="docutils literal notranslate"><span class="pre">interrupt</span></code> alone does not cancel model work.</p>
-<p>Tentative recovery is an internal session-open opt-in named <code class="docutils literal notranslate"><span class="pre">tentative_barge_in</span></code>, disabled by default and not exposed through the Realtime API. It requires one Dialog reply owner, one VAD or fused semantic boundary source, one utterance-based OpenAI transcription node, reliable boundary-to-ASR and boundary-to-Dialog routes, an ASR-to-Dialog transcript route, and at least one published paced audio source reached by Dialog’s canonical interrupt edges. Diverted recovery events, unsupported published formats, avatar or plugin output, and streaming-transcription profiles are ineligible. Sessions using manual turn detection or unsupported graphs keep their existing interruption behavior. When enabled, <code class="docutils literal notranslate"><span class="pre">turn_detection</span></code> is admission-only; component updates must retain the admitted Dialog, transcript source, and single conversation-transcript producer.</p>
+<p>Tentative recovery is an explicit session-open opt-in named <code class="docutils literal notranslate"><span class="pre">tentative_barge_in</span></code>, disabled by default. A deployment advertises <code class="docutils literal notranslate"><span class="pre">supports_tentative_barge_in</span></code>; the effective admission is reported in <code class="docutils literal notranslate"><span class="pre">session.updated.session.sglang.granted.tentative_barge_in</span></code> and may be false when that session’s settings make recovery ineligible. It requires one Dialog reply owner, one VAD or fused semantic boundary source, one utterance-based OpenAI transcription node, reliable boundary-to-ASR and boundary-to-Dialog routes, an ASR-to-Dialog transcript route, and at least one published paced audio source reached by Dialog’s canonical interrupt edges. Diverted recovery events, unsupported published formats, avatar or plugin output, and streaming-transcription profiles are ineligible. Sessions using manual turn detection or unsupported graphs keep their existing interruption behavior. When enabled, <code class="docutils literal notranslate"><span class="pre">turn_detection</span></code> is admission-only; component updates must retain the admitted Dialog, transcript source, and single conversation-transcript producer.</p>
 <p>For an enabled session, <code class="docutils literal notranslate"><span class="pre">speech.started</span></code> yields the active reply before ordinary graph routing. Speech stops and partial transcripts make no presentation decision. A successful final resolves all speech IDs associated with its ASR utterance atomically; the held reply resumes after every pending ID in that input group resolves, if no newer confirmed input requires interruption. A failed or missing final is an error and never means an empty transcript. A successful nonempty final fences the exact older reply’s presentation immediately, even while the group is incomplete. The transcript still reaches Dialog, which decides semantic interruption and emits the canonical ordered <code class="docutils literal notranslate"><span class="pre">interrupt</span></code> that cancels LLM/TTS work. That path also reports delivered audio so Dialog can keep only the heard portion in conversation history.</p>
 <p>When another automatic speech starts while an input group is unresolved, the coordinator groups it under the first speech ID. One ASR utterance may resolve several IDs in that group; IDs for later utterances remain pending. Dialog joins nonempty finals from separate utterances in speech order and admits one combined conversation turn after the group completes; all-empty groups create no turn. Empty fragments do not replace the group’s language or camera frame. A newer nonempty fragment can replace the frame, while one without a valid image preserves the earlier frame. A later start after completion opens a new group, with no added silence timer. Speech identity, grouping, and reply-origin fields stay internal and are removed from unauthorized node deliveries and client publication.</p>
 <p>When an eligible opt-in graph has one supported TTS admission target, tentative recovery automatically enables sentence-level TTS admission. New sentence requests wait during a hold while in-flight requests finish; resume releases the matching reply, and a confirmed interruption fences admission and follows the canonical cancellation path. Accepted EOS releases the existing hold so the reply can drain. This controls request admission only; it does not pause model work or limit GPU computation. Unsupported graphs keep their existing behavior.</p>
@@ -1495,7 +1534,7 @@ python<span class="w"> </span>playground/cascade/app.py<span class="w"> </span>-
 </div>
 <p>Have one conversation yourself before others use the demo. Ask a question, then speak over a long answer. The reply stops, and the page shows the part of it that the history kept.</p>
 <p id="inkling-2-mini-the-default-chat-model"><strong>Inkling-2-Mini, the default chat model</strong></p>
-<p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool</span></code>, the cascade that the benchmark and CI run, is <code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-tts-tool</span></code> with Inkling-2-Mini as its <code class="docutils literal notranslate"><span class="pre">chat</span></code> service. SGLang 1.0.0, the release that sglang-omni pins, has no Inkling-2-Mini model code, so Inkling-2-Mini with DSpark speculative decoding runs from commit <code class="docutils literal notranslate"><span class="pre">48177212585eeaabca4db7e434c00a9c8a7ae604</span></code>, the merge commit of <a class="reference external" href="https://github.com/sgl-project/sglang/pull/51926">sgl-project/sglang#51926</a>, with torch 2.14.1, FlashInfer 0.7.4 and sglang-kernel 0.4.11. That commit runs from a venv of its own, so SGLang 1.0.0 keeps serving every other model. Build the venv once on the GPU host; it is <code class="docutils literal notranslate"><span class="pre">INKLING_VENV</span></code>, by default <code class="docutils literal notranslate"><span class="pre">.venv-inkling</span></code> in the repository. The install builds SGLang without its Rust extensions, which need a Rust toolchain and which Inkling’s chat service does not use, checks the versions, the Inkling-2-Mini model and the parser methods that <code class="docutils literal notranslate"><span class="pre">chat_service</span></code> overrides, then looks for a compatible FlashInfer sampling AOT provider and uses FlashInfer’s minimal installer when one is missing. It loads the sampling module during installation, falling back to JIT compilation when a compatible AOT artifact is unavailable, so the first DSpark draft verification does not need to compile the sampling kernels.</p>
+<p><code class="docutils literal notranslate"><span class="pre">qwen3-asr-inkling-2-mini-vivian-tts-tool</span></code>, the cascade that the benchmark and CI run, is <code class="docutils literal notranslate"><span class="pre">qwen3-asr-qwen3.8-27b-vivian-tts-tool</span></code> with Inkling-2-Mini as its <code class="docutils literal notranslate"><span class="pre">chat</span></code> service. SGLang 1.0.0, the release that sglang-omni pins, has no Inkling-2-Mini model code, so Inkling-2-Mini with DSpark speculative decoding runs from commit <code class="docutils literal notranslate"><span class="pre">48177212585eeaabca4db7e434c00a9c8a7ae604</span></code>, the merge commit of <a class="reference external" href="https://github.com/sgl-project/sglang/pull/51926">sgl-project/sglang#51926</a>, with torch 2.14.1, FlashInfer 0.7.4 and sglang-kernel 0.4.11. That commit runs from a venv of its own, so SGLang 1.0.0 keeps serving every other model. Build the venv once on the GPU host; it is <code class="docutils literal notranslate"><span class="pre">INKLING_VENV</span></code>, by default <code class="docutils literal notranslate"><span class="pre">.venv-inkling</span></code> in the repository. The install builds SGLang without its Rust extensions, which need a Rust toolchain and which Inkling’s chat service does not use, checks the versions, the Inkling-2-Mini model and the parser methods that <code class="docutils literal notranslate"><span class="pre">chat_service</span></code> overrides, then looks for a compatible FlashInfer sampling AOT provider and uses FlashInfer’s minimal installer when one is missing. It loads the sampling module during installation, falling back to JIT compilation when a compatible AOT artifact is unavailable, so the first DSpark draft verification does not need to compile the sampling kernels. Repeated installs return early when the pinned SGLang environment already exists and a compatible sampling AOT module can be loaded without JIT compilation.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>examples/streaming_cascade/inkling_chat_service.sh<span class="w"> </span>install
 hf<span class="w"> </span>download<span class="w"> </span>thinkingmachines/Inkling-2-Mini<span class="w"> </span>--revision<span class="w"> </span>b85c3cfa615fc413cc9af3379f491b963f3b586a
 </pre></div>
@@ -1613,7 +1652,7 @@ hf<span class="w"> </span>download<span class="w"> </span>thinkingmachines/Inkli
 </section>
 <section id="priority-output-control">
 <h3>Priority output control<a class="headerlink" href="#priority-output-control" title="Link to this heading">#</a></h3>
-<p><code class="docutils literal notranslate"><span class="pre">GET</span> <span class="pre">/v1/realtime/capabilities</span></code> advertises <code class="docutils literal notranslate"><span class="pre">supports_priority_output_control</span></code>. It is available only for a reply-owned audio graph without plugin output. The setting is admission-only, defaults to off, and sends no extension events unless the first <code class="docutils literal notranslate"><span class="pre">session.update</span></code> opts in:</p>
+<p><code class="docutils literal notranslate"><span class="pre">GET</span> <span class="pre">/v1/realtime/capabilities</span></code> advertises <code class="docutils literal notranslate"><span class="pre">supports_priority_output_control</span></code> and <code class="docutils literal notranslate"><span class="pre">supports_tentative_barge_in</span></code>. The same support flags appear in <code class="docutils literal notranslate"><span class="pre">session.created.session.sglang</span></code>, where <code class="docutils literal notranslate"><span class="pre">granted</span></code> remains null. Priority playback control is available only for a reply-owned audio graph without plugin output. Its <code class="docutils literal notranslate"><span class="pre">priority_output_control</span></code> setting is admission-only, defaults to off, and sends no extension events unless the first <code class="docutils literal notranslate"><span class="pre">session.update</span></code> opts in. It can be enabled without tentative recovery:</p>
 <div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="nt">"type"</span><span class="p">:</span><span class="s2">"session.update"</span><span class="p">,</span><span class="nt">"event_id"</span><span class="p">:</span><span class="s2">"cfg-1"</span><span class="p">,</span><span class="nt">"session"</span><span class="p">:{</span><span class="nt">"output_modalities"</span><span class="p">:[</span><span class="s2">"text"</span><span class="p">,</span><span class="s2">"audio"</span><span class="p">],</span><span class="nt">"sglang"</span><span class="p">:{</span><span class="nt">"priority_output_control"</span><span class="p">:</span><span class="kc">true</span><span class="p">}}}</span>
 </pre></div>
 </div>
@@ -1637,7 +1676,10 @@ hf<span class="w"> </span>download<span class="w"> </span>thinkingmachines/Inkli
 </tbody>
 </table>
 </div>
-<p>These server events do not replace <code class="docutils literal notranslate"><span class="pre">response.done</span></code>. They cannot recall bytes already sent or interrupt a websocket send already in progress. Speech-start, speech-stop and input-transcription events may overtake held reply output; the retained reply keeps its original order, and chunk metadata continues to describe emission order rather than a globally reordered sequence. Input EOS releases an unresolved hold so the graph can drain. A confirmed interrupt still drops the interrupted reply’s queued presentation. A canonical <code class="docutils literal notranslate"><span class="pre">response.done</span></code> with <code class="docutils literal notranslate"><span class="pre">status:</span> <span class="pre">cancelled</span></code> ends that response’s local hold even if no playback STOP arrived, and session close ends all local holds. <code class="docutils literal notranslate"><span class="pre">response.cancel</span></code> interrupts the reply owner’s currently open response when its ordered control is processed. Clients should not send <code class="docutils literal notranslate"><span class="pre">sglang.output.*</span></code> events, and the browser demo does not enable or implement this extension.</p>
+<p>Tentative recovery is a separate opt-in. Request <code class="docutils literal notranslate"><span class="pre">tentative_barge_in:</span> <span class="pre">true</span></code> only with priority control and granted audio output. The browser demo requests both settings only when audio is selected, the page feature switch is enabled, both deployment support flags are true, and turn detection is not explicitly null. A priority-only session still handles the server’s playback events. A recovery request can be downgraded at session open; clients must use the effective value in <code class="docutils literal notranslate"><span class="pre">granted.tentative_barge_in</span></code>, not the deployment support flag.</p>
+<p>The server registers <code class="docutils literal notranslate"><span class="pre">response.created</span></code> with the output buffer before it forwards a pending pause, resume, or stop for that response. A pre-announcement control is emitted immediately after <code class="docutils literal notranslate"><span class="pre">response.created</span></code> and before any response audio can escape. Clients should keep PCM under its response ID, accept matching PCM that arrives during a pause, and resume at the exact retained sample position. Pause must freeze sample consumption, including the worklet’s unconsumed output buffer. This guarantees silence at the Worklet render output while paused; it does not measure or guarantee silence at the speakers, because audio already handed to the device may still be buffered. A matching stop discards that response’s local tail and rejects late PCM or stale controls; it never implies <code class="docutils literal notranslate"><span class="pre">response.cancel</span></code>.</p>
+<p>Normal <code class="docutils literal notranslate"><span class="pre">response.done</span></code> completes server generation but does not discard audio the client has already buffered. Server-generated audio can be delivered over the WebSocket and retained as client PCM before the Worklet renders it. A matching stop can discard that retained tail after the response is done. Playback controls cannot retract audio that has already been rendered or handed off to the audio device. Stop is destructive; pause is reversible. These events do not replace <code class="docutils literal notranslate"><span class="pre">response.done</span></code>, recall bytes already sent, or interrupt a WebSocket send already in progress. Speech-start, speech-stop and input-transcription events may overtake held reply output; the retained reply keeps its original order, and chunk metadata continues to describe emission order rather than a globally reordered sequence. Input EOS releases an unresolved hold so the graph can drain. A canonical <code class="docutils literal notranslate"><span class="pre">response.done</span></code> with <code class="docutils literal notranslate"><span class="pre">status:</span> <span class="pre">cancelled</span></code> ends that response’s local hold even if no playback STOP arrived, and session close ends all local holds. <code class="docutils literal notranslate"><span class="pre">response.cancel</span></code> interrupts the reply owner’s currently open response when its ordered control is processed. Once the server retires that reply, subsequent speech does not automatically issue playback controls for its remaining client-buffered tail. Clients should not send <code class="docutils literal notranslate"><span class="pre">sglang.output.*</span></code> events.</p>
+<p>Before <code class="docutils literal notranslate"><span class="pre">response.created</span></code>, unresolved holds and stops are retained and forwarded after response registration, before its audio can escape. A hold resolved before registration is coalesced away; clients do not need to receive an obsolete RESUME. Audio already handed to the physical device may remain audible after a Worklet pause or stop.</p>
 </section>
 </section>
 <section id="connect-a-client">
@@ -3717,7 +3759,7 @@ python<span class="w"> </span>-m<span class="w"> </span>benchmarks.eval.benchmar
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">avatar</span></code> in the open frame’s <code class="docutils literal notranslate"><span class="pre">params</span></code> sets the Session’s avatar, with the fields and limits of <code class="docutils literal notranslate"><span class="pre">sglang.avatar</span></code>, and its <code class="docutils literal notranslate"><span class="pre">image</span></code> <code class="docutils literal notranslate"><span class="pre">data</span></code> as bytes or base64 text. The talking-avatar stage refuses at open a field that its port does not list under <code class="docutils literal notranslate"><span class="pre">avatar_settings</span></code>. The server sends the picture to the nodes only with the open; every later operation of the Session carries its other params without it, and an <code class="docutils literal notranslate"><span class="pre">avatar</span></code> in a later <code class="docutils literal notranslate"><span class="pre">configure</span></code> changes nothing.</p>
-<p><code class="docutils literal notranslate"><span class="pre">nodes</span></code> maps a node name to options. An entry without <code class="docutils literal notranslate"><span class="pre">kind</span></code>, or with the node’s current kind, changes only the listed options; an entry with another kind replaces the node with a new one built from that entry alone, so it must list that kind’s required options. The new node takes over the conversation state of the old one. A <code class="docutils literal notranslate"><span class="pre">configure</span></code> reaches only the nodes that read <code class="docutils literal notranslate"><span class="pre">input</span></code> or <code class="docutils literal notranslate"><span class="pre">input:session</span></code>; a node that reads neither, such as <code class="docutils literal notranslate"><span class="pre">aligner</span></code> in the profiles, takes options only from the open frame. A node in the middle of a reply is replaced once the reply ends, and every node the <code class="docutils literal notranslate"><span class="pre">configure</span></code> reaches answers with a <code class="docutils literal notranslate"><span class="pre">configured</span></code> control naming its kind.</p>
+<p><code class="docutils literal notranslate"><span class="pre">nodes</span></code> maps a node name to options, and a client may set only the options that the node’s component lists in <code class="docutils literal notranslate"><span class="pre">session_fields</span></code>: the language, voice and sampling options such as <code class="docutils literal notranslate"><span class="pre">tts.voice</span></code>, <code class="docutils literal notranslate"><span class="pre">tts.language</span></code>, <code class="docutils literal notranslate"><span class="pre">llm.temperature</span></code> and <code class="docutils literal notranslate"><span class="pre">llm.max_tokens</span></code>. Any other key is refused with <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">session</span> <span class="pre">cannot</span> <span class="pre">set</span> <span class="pre">[...]</span> <span class="pre">of</span> <span class="pre">node</span> <span class="pre">...</span></code>, the update naming what the node does take; this includes <code class="docutils literal notranslate"><span class="pre">kind</span></code>, so a client cannot replace a node, and options such as the synthesizer’s <code class="docutils literal notranslate"><span class="pre">styles</span></code>, addresses, credentials and files, which stay with the server’s profile. A <code class="docutils literal notranslate"><span class="pre">configure</span></code> reaches only the nodes that read <code class="docutils literal notranslate"><span class="pre">input</span></code> or <code class="docutils literal notranslate"><span class="pre">input:session</span></code>; a node that reads neither, such as <code class="docutils literal notranslate"><span class="pre">aligner</span></code> in the profiles, takes options only from the open frame. A changed node is rebuilt and takes over the conversation state of the old one once its reply ends; a component that takes its options in place, such as the Sophon-Realtime policy, takes them at once. Every node the <code class="docutils literal notranslate"><span class="pre">configure</span></code> reaches answers with a <code class="docutils literal notranslate"><span class="pre">configured</span></code> control naming its kind.</p>
 <p>What needs a restart and what does not:</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -4799,7 +4841,7 @@ interruption or reply-boundary detection to VoiceChat.</p>
 <p>The cascade config’s <code class="docutils literal notranslate"><span class="pre">kind</span></code> shorthand expands each component into its own CPU stage and Session node, with the stages sharing the <code class="docutils literal notranslate"><span class="pre">cascade</span></code> process. Data and control edges use the same coordinator runtime as native model stages. Feedback edges must be declared explicitly; a native stage may read a component’s output directly.</p>
 <p>A node declares either a component <code class="docutils literal notranslate"><span class="pre">kind</span></code>, with its options beside it, or a <code class="docutils literal notranslate"><span class="pre">stages</span></code> route for a native model or the VAD. <code class="docutils literal notranslate"><span class="pre">inputs</span></code> lists the sources it reads: <code class="docutils literal notranslate"><span class="pre">input</span></code> is the client’s audio and controls, <code class="docutils literal notranslate"><span class="pre">node</span></code> a node’s every format, <code class="docutils literal notranslate"><span class="pre">node:format</span></code> one format, <code class="docutils literal notranslate"><span class="pre">input:session</span></code> the client’s controls, and <code class="docutils literal notranslate"><span class="pre">{kind:</span> <span class="pre">control,</span> <span class="pre">source,</span> <span class="pre">event}</span></code> a control edge. A component accepts the formats its kind consumes; the declaration is validated when the config loads: names are unique, every input exists, every format a component requires other than <code class="docutils literal notranslate"><span class="pre">session</span></code> controls is produced by one of its inputs, exactly one reply-ending kind publishes <code class="docutils literal notranslate"><span class="pre">session</span></code>, and the kinds that open turns (<code class="docutils literal notranslate"><span class="pre">dialog</span></code>) and end them (<code class="docutils literal notranslate"><span class="pre">openai_chat</span></code> or <code class="docutils literal notranslate"><span class="pre">openai_speech</span></code>) are present once. At startup every service kind is probed once: <code class="docutils literal notranslate"><span class="pre">openai_transcription</span></code>, <code class="docutils literal notranslate"><span class="pre">openai_chat</span></code> and <code class="docutils literal notranslate"><span class="pre">openai_speech</span></code> request <code class="docutils literal notranslate"><span class="pre">{base_url}/models</span></code>, <code class="docutils literal notranslate"><span class="pre">openai_chat</span></code> also streams one token sampled with the node’s settings so a kernel the service compiles on its first sampled request is built before the server is ready, <code class="docutils literal notranslate"><span class="pre">realtime_transcription</span></code> requests <code class="docutils literal notranslate"><span class="pre">/v1/models</span></code> on the HTTP form of its <code class="docutils literal notranslate"><span class="pre">base_url</span></code>, and a forced <code class="docutils literal notranslate"><span class="pre">alignment</span></code> requests <code class="docutils literal notranslate"><span class="pre">{alignment_url}/health</span></code> and aligns one second of silence; a failed probe fails the start with the node’s name.</p>
 <p>A kind is a config class with a default <code class="docutils literal notranslate"><span class="pre">kind</span></code>, a constructor and the formats it consumes and produces, registered through <code class="docutils literal notranslate"><span class="pre">COMPONENTS.register</span></code> in <code class="docutils literal notranslate"><span class="pre">sglang_omni.models.streaming_cascade.components</span></code>; <code class="docutils literal notranslate"><span class="pre">opens_turns</span></code> marks the kind that numbers turns, <code class="docutils literal notranslate"><span class="pre">ends_turns</span></code> the one whose <code class="docutils literal notranslate"><span class="pre">turn.done</span></code> ends a reply, and <code class="docutils literal notranslate"><span class="pre">optional</span></code> the consumed formats a configuration may leave unconnected. <code class="docutils literal notranslate"><span class="pre">running_transcript</span></code> is the kind that turns the one running text of a Nemotron 3.5 ASR stage served as a node of the same Session into utterance transcripts, cut at <code class="docutils literal notranslate"><span class="pre">speech.stopped</span></code> or at a commit plus <code class="docutils literal notranslate"><span class="pre">tail_ms</span></code>.</p>
-<p>A <code class="docutils literal notranslate"><span class="pre">configure</span></code> control reaches every node reading <code class="docutils literal notranslate"><span class="pre">input</span></code>. Its standard fields reach every node with the matching option, <code class="docutils literal notranslate"><span class="pre">instructions</span></code> as <code class="docutils literal notranslate"><span class="pre">system_prompt</span></code> and <code class="docutils literal notranslate"><span class="pre">sampling</span></code> as <code class="docutils literal notranslate"><span class="pre">temperature</span></code>, <code class="docutils literal notranslate"><span class="pre">max_tokens</span></code>; <code class="docutils literal notranslate"><span class="pre">nodes:</span> <span class="pre">{name:</span> <span class="pre">{...}}</span></code> changes one node’s options, and a different <code class="docutils literal notranslate"><span class="pre">kind</span></code> replaces its component, which adopts the previous one’s state. Names and inputs cannot change; a node is not replaced while it is speaking, the change waits for the reply to end. Each node answers with <code class="docutils literal notranslate"><span class="pre">configured</span> <span class="pre">{&quot;nodes&quot;:</span> <span class="pre">{name:</span> <span class="pre">kind}}</span></code> on its <code class="docutils literal notranslate"><span class="pre">session</span></code> output.</p>
+<p>A <code class="docutils literal notranslate"><span class="pre">configure</span></code> control reaches every node reading <code class="docutils literal notranslate"><span class="pre">input</span></code>. Its standard fields reach every node with the matching option, <code class="docutils literal notranslate"><span class="pre">instructions</span></code> as <code class="docutils literal notranslate"><span class="pre">system_prompt</span></code> and <code class="docutils literal notranslate"><span class="pre">sampling</span></code> as <code class="docutils literal notranslate"><span class="pre">temperature</span></code>, <code class="docutils literal notranslate"><span class="pre">max_tokens</span></code>; <code class="docutils literal notranslate"><span class="pre">nodes:</span> <span class="pre">{name:</span> <span class="pre">{...}}</span></code> changes one node’s options, only those its component lists in <code class="docutils literal notranslate"><span class="pre">session_fields</span></code>: the language, voice and sampling options such as <code class="docutils literal notranslate"><span class="pre">tts.language</span></code>, <code class="docutils literal notranslate"><span class="pre">llm.temperature</span></code> and <code class="docutils literal notranslate"><span class="pre">llm.max_tokens</span></code>. Addresses, credentials, files and the <code class="docutils literal notranslate"><span class="pre">kind</span></code> stay with the server’s profile, and the update fails naming the options it refused. Names and inputs cannot change. A changed node is rebuilt and adopts the previous instance’s state: an update that reaches it while the user is speaking is refused, and one that reaches it during a reply waits for the reply to end. A component that takes its options in place, such as the Sophon-Realtime policy, takes them at once, also while the user speaks. Each node answers with <code class="docutils literal notranslate"><span class="pre">configured</span> <span class="pre">{&quot;nodes&quot;:</span> <span class="pre">{name:</span> <span class="pre">kind}}</span></code> on its <code class="docutils literal notranslate"><span class="pre">session</span></code> output.</p>
 <p>An EOS append ends the input readers in graph order, after their upstream input readers finish. Its confirmation waits for pending routed input and published reply turns to drain. Background component failures fail the output read without waiting for another append.</p>
 <p>The cascade graph enables <code class="docutils literal notranslate"><span class="pre">shared_timeline</span></code>: its published reply chunks use one coordinator-owned media clock. A reply starts no earlier than the latest client audio or the previous reply’s audio end; audio advances that clock, and interruption resets it to the client audio clock. Speech boundaries retain their original input timestamps. Other graphs preserve their nodes’ timestamps by default.</p>
 </section>
@@ -4860,6 +4902,7 @@ interruption or reply-boundary detection to VoiceChat.</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-with-motion-miburi">Native Full Duplex with Motion: MIBURI</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-nemotron-voicechat">Native Full Duplex: Nemotron VoiceChat</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-haru">Native Full Duplex: Haru</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#native-full-duplex-amphionlive">Native Full Duplex: AmphionLive</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#turn-based-fish-realtime1-mini">Turn-Based: Fish Realtime1-Mini</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#turn-based-qwen3-omni">Turn-Based: Qwen3-Omni</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#streaming-cascade">Streaming Cascade</a></li>
@@ -4946,7 +4989,7 @@ By SGLang-Omni Team
   
   <div class="footer-item">
     <p class="last-updated">
-  Last updated on Dec 19, 2026.
+  Last updated on Dec 27, 2026.
   <br/>
 </p>
   </div>
